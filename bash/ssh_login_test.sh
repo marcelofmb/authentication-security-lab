@@ -1,12 +1,12 @@
-
 #!/bin/bash
+set -u
 
 echo "=================================="
 echo "         SSH LOGIN TEST"
 echo "=================================="
 
-read -p "Ubuntu Server IP: " SERVER
-read -p "Username: " USERNAME
+read -r -p "Ubuntu Server IP: " SERVER
+read -r -p "Username: " USERNAME
 
 echo
 echo "Connecting to $SERVER..."
@@ -19,4 +19,3 @@ ssh -o ConnectTimeout=5 \
 
 echo
 echo "SSH session ended."
-
